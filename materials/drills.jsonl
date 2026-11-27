@@ -1,0 +1,6 @@
+{"id":"d1","label":"标识两份备料","minutes":6,"station":"后厨台","before":[],"covers":["c1"],"how":"各贴一张标签后交换位置，按标签回指。"}
+{"id":"d2","label":"小锅分次挂勺","minutes":11,"station":"小锅","before":["c1"],"covers":["c2"],"how":"从同一杯取两次浆，保留挂勺观察。"}
+{"id":"d3","label":"同批复尝再调","minutes":9,"station":"后厨台","before":["c1"],"covers":["c3"],"how":"保留顺序与实际添加量。"}
+{"id":"d4","label":"双段练习","minutes":17,"station":"小锅","before":["c1"],"covers":["c2","c3"],"how":"同一份材料连续走两段，台面同步留给别组。"}
+{"id":"d5","label":"研磨与整粒的对照笔记","minutes":8,"station":"后厨台","before":[],"covers":["c4"],"how":"复述观察前先说明两种处理的条件。"}
+{"id":"d6","label":"同批装盘对照","minutes":9,"station":"后厨台","before":["c2","c3"],"covers":["c5"],"how":"装盘前后标清同批次标签。"}

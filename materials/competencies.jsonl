@@ -1,0 +1,5 @@
+{"id":"c1","label":"区分同一食材的不同批次","must":true,"prerequisite":[],"standard":"标记备用批和已处理批，观察能持续指向同一批。"}
+{"id":"c2","label":"制出稠度可控的芡汁","must":true,"prerequisite":["c1"],"standard":"选定同一份酱汁，分次添浆并观察挂勺。小锅同样可增稠，但须有添浆和结果两类观察。提前配好的成品没有体现添浆。"}
+{"id":"c3","label":"控制前后两次调味","must":true,"prerequisite":["c1"],"standard":"以同一批食材完成初调、复尝、再调。只写品尝或调味计划不足。"}
+{"id":"c4","label":"解释两种香料处理的区别","must":false,"prerequisite":[],"standard":"说清研磨与整粒回收如何影响出味及观察，能用笔记说明。"}
+{"id":"c5","label":"用芡汁完成同批装盘对照","must":false,"prerequisite":["c2","c3"],"standard":"有同批装盘并说明两次试样的差异。"}
