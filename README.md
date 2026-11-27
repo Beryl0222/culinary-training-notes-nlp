@@ -14,7 +14,7 @@
 
 ### sessions.jsonl
 
-字段为 `id`、`learner`、`minutes`、`station`、`slots`。紧接常规课的一堂补练计划。工位的可预约窗口以开课后的分钟计，半开区间。
+字段为 `id`、`learner`、`minutes`、`station`、`slots`。同一堂补练对每位学员的预约限制。工位只有一个且由全班共用，窗口以共同开课后的分钟计，半开区间。
 
 ### drills.jsonl
 
